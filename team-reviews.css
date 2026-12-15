@@ -1,5 +1,7 @@
 .wd-reviews{background:#151713;color:#efede7;padding:clamp(76px,11vw,140px) clamp(20px,5vw,72px)}
-.wd-reviews-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px;margin-bottom:clamp(46px,6vw,78px);padding:clamp(24px,4vw,42px);border:1px solid rgba(255,255,255,.14);background:radial-gradient(circle at 12% 20%,rgba(232,185,86,.13),transparent 55%),linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.wd-reviews-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px;margin-bottom:clamp(46px,6vw,78px);padding:clamp(24px,4vw,42px);border:1px solid rgba(255,255,255,.14);background:radial-gradient(circle at 12% 20%,rgba(232,185,86,.13),transparent 55%),linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.015));text-decoration:none;color:inherit;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.wd-reviews-banner:hover,.wd-reviews-banner:focus-visible{border-color:rgba(232,185,86,.5);background:radial-gradient(circle at 12% 20%,rgba(232,185,86,.2),transparent 58%),linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.025));outline:none}
+.wd-reviews-banner:hover .wd-gverified{border-color:rgba(232,185,86,.55);color:#fff}
 .wd-gbadge-left{display:flex;flex-wrap:wrap;align-items:center;gap:16px clamp(18px,3vw,30px)}
 .wd-glogo{width:clamp(46px,6vw,64px);height:clamp(46px,6vw,64px);flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .wd-glogo svg{width:56%;height:56%;display:block}

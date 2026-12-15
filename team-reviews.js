@@ -23,20 +23,22 @@
   const GOOGLE_G=`<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`;
   const CHECK_SVG=`<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#E8B956" stroke-width="1.4"/><path d="M6.3 10.2l2.4 2.4 5-5.2" stroke="#E8B956" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+  const GOOGLE_REVIEWS_URL='https://www.google.com/maps/place/Woodates+Carpentry+Pte+Ltd/@1.3330826,103.6976879,17z/data=!3m1!5s0x31da0f8ed3dd69b5:0xe59a9a1481c3469e!4m8!3m7!1s0x31da19e0fd8af66f:0x94011c39f64537ff!8m2!3d1.3330826!4d103.6976879!9m1!1b1!16s%2Fg%2F11kjnc9_v0';
+
   const reviewsHost=document.querySelector('[data-woodates-reviews]');
   if(reviewsHost){
     reviewsHost.outerHTML=`<section class="wd-reviews" id="reviews" aria-label="Google Reviews">
-      <div class="wd-reviews-banner">
+      <a class="wd-reviews-banner" href="${GOOGLE_REVIEWS_URL}" target="_blank" rel="noopener noreferrer" aria-label="Read 48 verified Google Reviews for Woodates Carpentry in a new tab">
         <div class="wd-gbadge-left">
           <div class="wd-glogo">${GOOGLE_G}</div>
           <div class="wd-gscore-wrap"><span class="wd-gscore">4.9</span><span class="wd-goutof">/ 5.0</span></div>
           <div class="wd-gstars-block">
             <div class="wd-gstars" aria-label="4.9 out of 5 stars">${STAR_SVG.repeat(5)}</div>
-            <div class="wd-gmeta"><span class="wd-gtitle">Google Reviews</span><span class="wd-gsub">Woodates Carpentry · Singapore</span></div>
+            <div class="wd-gmeta"><span class="wd-gtitle">Google Reviews · 48 Reviews</span><span class="wd-gsub">Woodates Carpentry · Singapore</span></div>
           </div>
         </div>
-        <div class="wd-gverified">${CHECK_SVG}<span>Verified Homeowner Reviews</span></div>
-      </div>
+        <div class="wd-gverified">${CHECK_SVG}<span>Read Google Reviews ↗</span></div>
+      </a>
       <div class="wd-quotes">${REVIEWS.map(r=>`<div class="wd-quote"><blockquote>“${r.quote}”</blockquote><cite>${r.author}</cite></div>`).join('')}</div>
     </section>`;
   }
