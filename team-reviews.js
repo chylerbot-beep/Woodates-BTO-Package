@@ -6,25 +6,36 @@
   ];
 
   const TEAM=[
-    {id:"chong",name:"Chong",role:"Founder",motto:"The heart and soul of Woodates.",photo:"team/chong.jpg",bio:"Often referred to as our very own “Renovation Wikipedia”, Chong brings deep hands-on knowledge across carpentry, tiling, electrical, plumbing and site problem-solving—ensuring every design looks refined and works seamlessly in real life.",tags:["Practical","Quality-driven","Hands-on"]},
-    {id:"daniel",name:"Daniel",role:"Designer",motto:"Personal by design.",photo:"team/daniel.jpg",bio:"Creates spaces that feel genuinely personal—thoughtfully shaped around each homeowner’s lifestyle, routines and vision, balancing aesthetic warmth with everyday practicality.",tags:["Personal","Lifestyle-led","Practical"]},
-    {id:"queenie",name:"Queenie",role:"Designer",motto:"Beauty that makes sense.",photo:"team/queenie.jpg",bio:"Pretty is never enough—it has to make sense too. Queenie obsesses over the small functional details that make a home feel calm and effortless to live in every day.",tags:["Detail-conscious","Beautiful & practical"]},
-    {id:"xueqi",name:"Xue Qi",role:"Designer",motto:"Better, beyond beautiful.",photo:"team/xueqi.jpg",bio:"Always looking at how a space can work better, not just look prettier—exploring layouts, flow and carpentry details until the entire home feels natural.",tags:["Explorative","Considered","Function-led"]},
-    {id:"shan",name:"Shan",role:"Senior Designer",motto:"Potential in every corner.",photo:"team/shan.jpg",bio:"Give him an awkward corner and he will find a way to make it work. With an architectural background, Shan loves turning challenging layouts into clever, functional homes.",tags:["Space-efficient","Function-led"]},
-    {id:"lucas",name:"Lucas",role:"Designer",motto:"Ideas, made real.",photo:"team/lucas.jpg",bio:"Turns homeowner ideas into real, livable spaces with a straightforward, honest and practical approach—“what you see is what you get.”",tags:["Simple","Honest","Practical"]},
-    {id:"vincy",name:"Vincy",role:"Designer",motto:"Light. Detail. Difference.",photo:"team/vincy.jpg",bio:"Backed by 10 years of experience in lighting and bathrooms, Vincy brings deep product and illumination expertise into creating warm, well-resolved spaces.",tags:["Lighting-led","Detail-conscious","Practical"]},
-    {id:"jimmy",name:"Jimmy",role:"Designer",motto:"Less, thoughtfully done.",photo:"team/jimmy.jpg",bio:"Focused on clean, minimalist interiors where every line serves a purpose—crafting calm, functional elegance tailored to everyday living.",tags:["Clean minimalism","Functional elegance"]},
-    {id:"yokehan",name:"Yoke Han",role:"Designer",motto:"Simplicity, with warmth.",photo:"team/yokehan.jpg",bio:"Combines warm minimalist palettes with practical storage and comfort, designing homes that feel settled and personal from day one.",tags:["Warm minimalism","Comfortable","Practical"]},
-    {id:"pengfei",name:"Pengfei",role:"Designer",motto:"A different point of view.",photo:"team/pengfei.jpg",bio:"Approaches each home with fresh eyes—exploring unexpected ideas and thoughtful spatial touches that make every residence uniquely meaningful.",tags:["Explorative","Individual","Meaningful"]},
-    {id:"anson",name:"Anson",role:"Site Manager & Coordinator",motto:"Bringing it all together.",photo:"team/anson.jpg",bio:"Oversees and coordinates renovation works on site from start to handover, keeping design intent, workmanship quality and schedules tightly aligned.",tags:["Hands-on","Coordinated","Detail-aware"]}
+    {id:"chong",name:"Chong",role:"Founder",photo:"team/chong.jpg",bio:"Often referred to as our very own “Renovation Wikipedia”, Chong brings deep hands-on knowledge across carpentry, tiling, electrical, plumbing and site problem-solving—ensuring every design looks refined and works seamlessly in real life.",tags:["Practical","Quality-driven","Hands-on"]},
+    {id:"daniel",name:"Daniel",role:"Designer",photo:"team/daniel.jpg",bio:"Creates spaces that feel genuinely personal—thoughtfully shaped around each homeowner’s lifestyle, routines and vision, balancing aesthetic warmth with everyday practicality.",tags:["Personal","Lifestyle-led","Practical"]},
+    {id:"queenie",name:"Queenie",role:"Designer",photo:"team/queenie.jpg",bio:"Pretty is never enough—it has to make sense too. Queenie obsesses over the small functional details that make a home feel calm and effortless to live in every day.",tags:["Detail-conscious","Beautiful & practical"]},
+    {id:"xueqi",name:"Xue Qi",role:"Designer",photo:"team/xueqi.jpg",bio:"Always looking at how a space can work better, not just look prettier—exploring layouts, flow and carpentry details until the entire home feels natural.",tags:["Explorative","Considered","Function-led"]},
+    {id:"shan",name:"Shan",role:"Senior Designer",photo:"team/shan.jpg",bio:"Give him an awkward corner and he will find a way to make it work. With an architectural background, Shan loves turning challenging layouts into clever, functional homes.",tags:["Space-efficient","Function-led"]},
+    {id:"lucas",name:"Lucas",role:"Designer",photo:"team/lucas.jpg",bio:"Turns homeowner ideas into real, livable spaces with a straightforward, honest and practical approach—“what you see is what you get.”",tags:["Simple","Honest","Practical"]},
+    {id:"vincy",name:"Vincy",role:"Designer",photo:"team/vincy.jpg",bio:"Backed by 10 years of experience in lighting and bathrooms, Vincy brings deep product and illumination expertise into creating warm, well-resolved spaces.",tags:["Lighting-led","Detail-conscious","Practical"]},
+    {id:"jimmy",name:"Jimmy",role:"Designer",photo:"team/jimmy.jpg",bio:"Focused on clean, minimalist interiors where every line serves a purpose—crafting calm, functional elegance tailored to everyday living.",tags:["Clean minimalism","Functional elegance"]},
+    {id:"yokehan",name:"Yoke Han",role:"Designer",photo:"team/yokehan.jpg",bio:"Combines warm minimalist palettes with practical storage and comfort, designing homes that feel settled and personal from day one.",tags:["Warm minimalism","Comfortable","Practical"]},
+    {id:"pengfei",name:"Pengfei",role:"Designer",photo:"team/pengfei.jpg",bio:"Approaches each home with fresh eyes—exploring unexpected ideas and thoughtful spatial touches that make every residence uniquely meaningful.",tags:["Explorative","Individual","Meaningful"]},
+    {id:"anson",name:"Anson",role:"Site Manager & Coordinator",photo:"team/anson.jpg",bio:"Oversees and coordinates renovation works on site from start to handover, keeping design intent, workmanship quality and schedules tightly aligned.",tags:["Hands-on","Coordinated","Detail-aware"]}
   ];
+
+  const STAR_SVG=`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B956" d="M12 2.2l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.1l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z"/></svg>`;
+  const GOOGLE_G=`<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`;
+  const CHECK_SVG=`<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#E8B956" stroke-width="1.4"/><path d="M6.3 10.2l2.4 2.4 5-5.2" stroke="#E8B956" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   const reviewsHost=document.querySelector('[data-woodates-reviews]');
   if(reviewsHost){
-    reviewsHost.outerHTML=`<section class="wd-reviews" id="reviews">
-      <div class="wd-reviews-head">
-        <div><span class="eyebrow">Verified homeowner feedback</span><h2>Homes are personal.<br>So is the process.</h2></div>
-        <p class="wd-rating">★★★★★ &nbsp; 4.9 / 5.0 on Google Reviews</p>
+    reviewsHost.outerHTML=`<section class="wd-reviews" id="reviews" aria-label="Google Reviews">
+      <div class="wd-reviews-banner">
+        <div class="wd-gbadge-left">
+          <div class="wd-glogo">${GOOGLE_G}</div>
+          <div class="wd-gscore-wrap"><span class="wd-gscore">4.9</span><span class="wd-goutof">/ 5.0</span></div>
+          <div class="wd-gstars-block">
+            <div class="wd-gstars" aria-label="4.9 out of 5 stars">${STAR_SVG.repeat(5)}</div>
+            <div class="wd-gmeta"><span class="wd-gtitle">Google Reviews</span><span class="wd-gsub">Woodates Design &amp; Build · Singapore</span></div>
+          </div>
+        </div>
+        <div class="wd-gverified">${CHECK_SVG}<span>Verified Homeowner Reviews</span></div>
       </div>
       <div class="wd-quotes">${REVIEWS.map(r=>`<div class="wd-quote"><blockquote>“${r.quote}”</blockquote><cite>${r.author}</cite></div>`).join('')}</div>
     </section>`;
@@ -42,7 +53,6 @@
         <div class="wd-member-meta">
           <div class="wd-member-name"><span>${m.name}</span><span>↗</span></div>
           <span class="wd-member-role">${m.role}</span>
-          <p class="wd-member-line">${m.motto}</p>
         </div>
       </button>`).join('')}</div>
     </section>`;
@@ -52,14 +62,13 @@
     modal.setAttribute('role','dialog');
     modal.setAttribute('aria-modal','true');
     modal.setAttribute('aria-hidden','true');
-    modal.innerHTML=`<div class="wd-bio-card"><button class="wd-bio-close" type="button" aria-label="Close profile">×</button><img class="wd-bio-img" alt=""><div class="wd-bio-body"><span class="wd-bio-role"></span><h3 class="wd-bio-name"></h3><p class="wd-bio-motto"></p><p class="wd-bio-text"></p><div class="wd-bio-tags"></div></div></div>`;
+    modal.innerHTML=`<div class="wd-bio-card"><button class="wd-bio-close" type="button" aria-label="Close profile">×</button><img class="wd-bio-img" alt=""><div class="wd-bio-body"><span class="wd-bio-role"></span><h3 class="wd-bio-name"></h3><p class="wd-bio-text"></p><div class="wd-bio-tags"></div></div></div>`;
     document.body.appendChild(modal);
 
     const closeBtn=modal.querySelector('.wd-bio-close');
     const imgEl=modal.querySelector('.wd-bio-img');
     const roleEl=modal.querySelector('.wd-bio-role');
     const nameEl=modal.querySelector('.wd-bio-name');
-    const mottoEl=modal.querySelector('.wd-bio-motto');
     const textEl=modal.querySelector('.wd-bio-text');
     const tagsEl=modal.querySelector('.wd-bio-tags');
     let lastTrigger=null;
@@ -71,7 +80,6 @@
       imgEl.src=m.photo;imgEl.alt=`${m.name} — ${m.role} at Woodates`;
       roleEl.textContent=m.role;
       nameEl.textContent=m.name;
-      mottoEl.textContent=m.motto;
       textEl.textContent=m.bio;
       tagsEl.innerHTML=m.tags.map(t=>`<span>${t}</span>`).join('');
       modal.classList.add('open');
@@ -91,7 +99,6 @@
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeMember()});
   }
 
-  // Desktop BTO Package dropdown toggle for touch/click accessibility
   document.querySelectorAll('.desktop-drop').forEach(drop=>{
     const btn=drop.querySelector('.desktop-drop-btn');
     if(!btn)return;

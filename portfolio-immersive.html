@@ -9,13 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link href="site-nav.css" rel="stylesheet">
-  <link href="project-gallery.css" rel="stylesheet">
-  <link href="team-reviews.css" rel="stylesheet">
+  <link href="site-nav.css?v=20261215-2" rel="stylesheet">
+  <link href="project-gallery.css?v=20261215-2" rel="stylesheet">
+  <link href="team-reviews.css?v=20261215-2" rel="stylesheet">
   <style>
     :root{--ink:#151713;--paper:#ece8df;--pad:clamp(20px,5vw,72px)}
     *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;background:var(--ink);color:#fff;font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;width:100%}
-    .header{position:fixed;z-index:50;inset:0 0 auto;height:calc(76px + env(safe-area-inset-top));padding:env(safe-area-inset-top) var(--pad) 0;display:flex;align-items:center;justify-content:space-between;color:#fff;text-shadow:0 1px 14px #0008;transition:.35s}.header.scrolled{background:#151713aa;backdrop-filter:blur(14px)}.menu-open .header{color:#fff;text-shadow:0 1px 14px #0008}.brand{font-weight:600;letter-spacing:.1em;text-transform:uppercase}.back{display:none;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}.menu-btn{position:relative;width:44px;height:44px;border:0;background:none;color:inherit;cursor:pointer}.menu-btn span,.menu-btn:after{content:"";position:absolute;left:11px;width:22px;height:1px;background:currentColor;transition:.3s}.menu-btn span{top:18px}.menu-btn:after{top:25px}.menu-open .menu-btn span{transform:translateY(3.5px) rotate(45deg)}.menu-open .menu-btn:after{transform:translateY(-3.5px) rotate(-45deg)}
+    .header{position:fixed;z-index:50;inset:0 0 auto;height:calc(76px + env(safe-area-inset-top));padding:env(safe-area-inset-top) var(--pad) 0;display:flex;align-items:center;justify-content:space-between;color:#fff;text-shadow:0 1px 14px #0008;transition:.35s}.header.scrolled{background:#151713aa;backdrop-filter:blur(14px)}.menu-open .header{color:#fff;text-shadow:0 1px 14px #0008}.brand{font-weight:600;letter-spacing:.1em;text-transform:uppercase}.desktop-nav{display:none}.back{display:none;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}.menu-btn{position:relative;width:44px;height:44px;border:0;background:none;color:inherit;cursor:pointer}.menu-btn span,.menu-btn:after{content:"";position:absolute;left:11px;width:22px;height:1px;background:currentColor;transition:.3s}.menu-btn span{top:18px}.menu-btn:after{top:25px}.menu-open .menu-btn span{transform:translateY(3.5px) rotate(45deg)}.menu-open .menu-btn:after{transform:translateY(-3.5px) rotate(-45deg)}
     .menu{position:fixed;z-index:40;inset:0;background:var(--ink);padding:calc(120px + env(safe-area-inset-top)) var(--pad) calc(36px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;visibility:hidden;opacity:0;transition:.4s}.menu-open .menu{visibility:visible;opacity:1}.menu nav{display:grid;gap:8px}.menu nav a{font-size:clamp(2.7rem,12vw,7rem);line-height:.95;letter-spacing:-.06em}.menu small,.eyebrow{font-size:.68rem;letter-spacing:.17em;text-transform:uppercase}
     .intro{padding:calc(105px + env(safe-area-inset-top)) var(--pad) 34px;background:var(--ink);color:#fff;display:grid;gap:28px}.intro-top{display:flex;align-items:end;justify-content:space-between;gap:24px}.intro h1{font-size:clamp(3.7rem,11vw,8rem);font-weight:400;line-height:.82;letter-spacing:-.075em;margin:0}.intro .count{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;color:#c7c8c1}
     .filters{display:flex;flex-wrap:wrap;gap:8px 26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}.filter-btn{position:relative;border:0;background:none;padding:8px 0 10px;color:#8e9188;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:color .25s;display:inline-flex;align-items:baseline;gap:6px}.filter-btn span{font-size:.62rem;opacity:.65}.filter-btn:hover,.filter-btn:focus-visible{color:#fff;outline:none}.filter-btn:focus-visible{text-decoration:underline;text-underline-offset:6px}.filter-btn[aria-pressed="true"]{color:#fff}.filter-btn[aria-pressed="true"]:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:#fff}
@@ -100,7 +100,7 @@
     {id:'open-arc',property:'3-room BTO',address:'483C Yishun Grove',name:'Open Arc',images:['3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-1.png','3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-2.png','3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-3.png','3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-4.png']},
     {id:'still-house',property:'4-room BTO',address:'1B Kempas',name:'The Coffee House',images:['images/kempas-contemporary-1.png','images/kempas-contemporary-2.png','images/kempas-contemporary-3.png','images/kempas-contemporary-4.png']}
   ];</script>
-  <script src="project-gallery.js"></script>
-  <script src="team-reviews.js"></script>
+  <script src="project-gallery.js?v=20261215-2"></script>
+  <script src="team-reviews.js?v=20261215-2"></script>
 </body>
 </html>
