@@ -32,7 +32,7 @@
           <div class="wd-gscore-wrap"><span class="wd-gscore">4.9</span><span class="wd-goutof">/ 5.0</span></div>
           <div class="wd-gstars-block">
             <div class="wd-gstars" aria-label="4.9 out of 5 stars">${STAR_SVG.repeat(5)}</div>
-            <div class="wd-gmeta"><span class="wd-gtitle">Google Reviews</span><span class="wd-gsub">Woodates Design &amp; Build · Singapore</span></div>
+            <div class="wd-gmeta"><span class="wd-gtitle">Google Reviews</span><span class="wd-gsub">Woodates Carpentry · Singapore</span></div>
           </div>
         </div>
         <div class="wd-gverified">${CHECK_SVG}<span>Verified Homeowner Reviews</span></div>
