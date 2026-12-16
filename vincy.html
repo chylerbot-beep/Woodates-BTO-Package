@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link href="site-nav.css?v=20261215-2" rel="stylesheet">
-  <link href="project-gallery.css?v=20261215-3" rel="stylesheet">
+  <link href="project-gallery.css?v=20261216-2" rel="stylesheet">
   <link href="designer-portfolio.css?v=20261216-1" rel="stylesheet">
   <link href="whatsapp-widget.css?v=20260810-2" rel="stylesheet">
 </head>
@@ -27,8 +27,8 @@
     function toggleMenu(force){const open=typeof force==='boolean'?force:!body.classList.contains('menu-open');body.classList.toggle('menu-open',open);button.setAttribute('aria-expanded',open);button.setAttribute('aria-label',open?'Close menu':'Open menu');menu.setAttribute('aria-hidden',!open)}
     button.addEventListener('click',()=>toggleMenu());menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>40),{passive:true});
   </script>
-  <script src="designer-portfolio.js?v=20261216-1"></script>
-  <script src="project-gallery.js?v=20261215-2"></script>
+  <script src="designer-portfolio.js?v=20261216-2"></script>
+  <script src="project-gallery.js?v=20261216-2"></script>
   <script src="team-reviews.js?v=20261216-1"></script>
 </body>
 </html>

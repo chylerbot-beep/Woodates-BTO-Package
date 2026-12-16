@@ -35,14 +35,14 @@
         {
           id:"cement-glow",
           category:"hdb",
-          property:"HDB",
+          property:"4-room BTO",
           address:"97A Circuit Road",
           name:"Cement & Glow",
           pos:"50% 50%",
           images:[
-            "projects/97a-circuit-road/97a-circuit-road-1.jpg",
+            "projects/97a-circuit-road/97a-circuit-road-1.jpg?v=2",
             "projects/97a-circuit-road/97a-circuit-road-2.jpg",
-            "projects/97a-circuit-road/97a-circuit-road-3.jpg",
+            "projects/97a-circuit-road/97a-circuit-road-3.jpg?v=2",
             "projects/97a-circuit-road/97a-circuit-road-4.jpg"
           ]
         }
@@ -130,8 +130,8 @@
       projects:[
         {
           id:"soft-arch",
-          category:"hdb",
-          property:"BTO",
+          category:"condo",
+          property:"Condo",
           address:"113A Pasir Ris Grove",
           name:"Soft Arch",
           pos:"50% 50%",
@@ -155,15 +155,15 @@
         {
           id:"timber-arch",
           category:"hdb",
-          property:"BTO",
+          property:"4-room BTO",
           address:"224A Mount Vernon",
           name:"Timber Arch",
           pos:"50% 50%",
           images:[
             "projects/224a-mount-vernon/224a-mount-vernon-1.jpg",
             "projects/224a-mount-vernon/224a-mount-vernon-2.jpg",
-            "projects/224a-mount-vernon/224a-mount-vernon-3.jpg",
-            "projects/224a-mount-vernon/224a-mount-vernon-4.jpg"
+            "projects/224a-mount-vernon/224a-mount-vernon-3.jpg?v=2",
+            "projects/224a-mount-vernon/224a-mount-vernon-4.jpg?v=2"
           ]
         }
       ]
@@ -184,10 +184,10 @@
           name:"Curved Cove",
           pos:"50% 50%",
           images:[
-            "projects/824-hdb/824-hdb-1.jpg",
-            "projects/824-hdb/824-hdb-2.jpg",
-            "projects/824-hdb/824-hdb-3.jpg",
-            "projects/824-hdb/824-hdb-4.jpg"
+            "projects/824-hdb/824-hdb-1.jpg?v=2",
+            "projects/824-hdb/824-hdb-2.jpg?v=2",
+            "projects/824-hdb/824-hdb-3.jpg?v=2",
+            "projects/824-hdb/824-hdb-4.jpg?v=2"
           ]
         }
       ]
@@ -205,6 +205,7 @@
     property:p.property,
     address:p.address,
     name:p.name,
+    designer:{id:designer.id,name:designer.name},
     images:p.images
   }));
 
