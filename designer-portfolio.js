@@ -59,7 +59,7 @@
         {
           id:"monolith-slate",
           category:"hdb",
-          property:"HDB",
+          property:"HDB Resale",
           address:"Blk 126A",
           name:"Monolith Slate",
           pos:"50% 48%",
@@ -179,7 +179,7 @@
         {
           id:"curved-cove",
           category:"hdb",
-          property:"HDB",
+          property:"HDB Resale",
           address:"Blk 824",
           name:"Curved Cove",
           pos:"50% 50%",
