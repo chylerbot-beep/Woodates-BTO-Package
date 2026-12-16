@@ -43,6 +43,7 @@
     </section>`;
   }
 
+  const PORTFOLIO_IDS=new Set(["chong","daniel","queenie","xueqi","shan","lucas","vincy","pengfei"]);
   const teamHost=document.querySelector('[data-woodates-team]');
   if(teamHost){
     teamHost.outerHTML=`<section class="wd-team" id="team">
@@ -50,7 +51,15 @@
         <div><span class="eyebrow">The people behind every home</span><h2>Real designers.<br>One accountable team.</h2></div>
         <p>From space planning and 3D design to our own carpentry factory and on-site coordination—meet the specialists behind Woodates.</p>
       </div>
-      <div class="wd-team-grid">${TEAM.map(m=>`<button class="wd-member" type="button" data-member="${m.id}" aria-label="Read about ${m.name}, ${m.role}">
+      <div class="wd-team-grid">${TEAM.map(m=>PORTFOLIO_IDS.has(m.id)
+        ? `<a class="wd-member" href="${m.id}.html" aria-label="View ${m.name}'s portfolio, ${m.role}">
+        <div class="wd-member-photo"><img src="${m.photo}" alt="${m.name} — ${m.role} at Woodates" loading="lazy"></div>
+        <div class="wd-member-meta">
+          <div class="wd-member-name"><span>${m.name}</span><span>↗</span></div>
+          <span class="wd-member-role">${m.role} · Portfolio</span>
+        </div>
+      </a>`
+        : `<button class="wd-member" type="button" data-member="${m.id}" aria-label="Read about ${m.name}, ${m.role}">
         <div class="wd-member-photo"><img src="${m.photo}" alt="${m.name} — ${m.role} at Woodates" loading="lazy"></div>
         <div class="wd-member-meta">
           <div class="wd-member-name"><span>${m.name}</span><span>↗</span></div>
@@ -95,7 +104,7 @@
       document.body.classList.remove('gallery-open');
       if(lastTrigger)lastTrigger.focus();
     }
-    document.querySelectorAll('.wd-member').forEach(btn=>btn.addEventListener('click',()=>openMember(btn.dataset.member,btn)));
+    document.querySelectorAll('button.wd-member').forEach(btn=>btn.addEventListener('click',()=>openMember(btn.dataset.member,btn)));
     closeBtn.addEventListener('click',closeMember);
     modal.addEventListener('click',e=>{if(e.target===modal)closeMember()});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeMember()});

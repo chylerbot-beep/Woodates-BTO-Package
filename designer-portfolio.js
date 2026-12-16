@@ -1,0 +1,288 @@
+(()=>{
+  const DESIGNERS=[
+    {
+      id:"queenie",
+      name:"Queenie",
+      role:"Designer",
+      photo:"team/queenie.jpg",
+      bio:"Pretty is never enough—it has to make sense too. Queenie obsesses over the small functional details that make a home feel calm and effortless to live in every day.",
+      tags:["Detail-conscious","Beautiful & practical"],
+      projects:[
+        {
+          id:"gathering-nook",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"588A Costa Grove",
+          name:"Piano & Hearth",
+          pos:"50% 55%",
+          images:[
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-1.jpg",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-2.jpg?v=2",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-3.jpg?v=2",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"xueqi",
+      name:"Xue Qi",
+      role:"Designer",
+      photo:"team/xueqi.jpg",
+      bio:"Always looking at how a space can work better, not just look prettier—exploring layouts, flow and carpentry details until the entire home feels natural.",
+      tags:["Explorative","Considered","Function-led"],
+      projects:[
+        {
+          id:"cement-glow",
+          category:"hdb",
+          property:"HDB",
+          address:"97A Circuit Road",
+          name:"Cement & Glow",
+          pos:"50% 50%",
+          images:[
+            "projects/97a-circuit-road/97a-circuit-road-1.jpg",
+            "projects/97a-circuit-road/97a-circuit-road-2.jpg",
+            "projects/97a-circuit-road/97a-circuit-road-3.jpg",
+            "projects/97a-circuit-road/97a-circuit-road-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"chong",
+      name:"Chong",
+      role:"Founder",
+      photo:"team/chong.jpg",
+      bio:"Often referred to as our very own “Renovation Wikipedia”, Chong brings deep hands-on knowledge across carpentry, tiling, electrical, plumbing and site problem-solving—ensuring every design looks refined and works seamlessly in real life.",
+      tags:["Practical","Quality-driven","Hands-on"],
+      projects:[
+        {
+          id:"monolith-slate",
+          category:"hdb",
+          property:"HDB",
+          address:"Blk 126A",
+          name:"Monolith Slate",
+          pos:"50% 48%",
+          images:[
+            "projects/126a-bto/126a-bto-1.jpg",
+            "projects/126a-bto/126a-bto-2.jpg",
+            "projects/126a-bto/126a-bto-3.jpg",
+            "projects/126a-bto/126a-bto-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"daniel",
+      name:"Daniel",
+      role:"Designer",
+      photo:"team/daniel.jpg",
+      bio:"Creates spaces that feel genuinely personal—thoughtfully shaped around each homeowner’s lifestyle, routines and vision, balancing aesthetic warmth with everyday practicality.",
+      tags:["Personal","Lifestyle-led","Practical"],
+      projects:[
+        {
+          id:"veined-stone",
+          category:"landed",
+          property:"Landed",
+          address:"Tai Keng Garden",
+          name:"Veined Stone",
+          pos:"50% 45%",
+          images:[
+            "projects/tai-keng-garden/tai-keng-garden-1.jpg",
+            "projects/tai-keng-garden/tai-keng-garden-2.jpg",
+            "projects/tai-keng-garden/tai-keng-garden-3.jpg",
+            "projects/tai-keng-garden/tai-keng-garden-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"pengfei",
+      name:"Pengfei",
+      role:"Designer",
+      photo:"team/pengfei.jpg",
+      bio:"Approaches each home with fresh eyes—exploring unexpected ideas and thoughtful spatial touches that make every residence uniquely meaningful.",
+      tags:["Explorative","Individual","Meaningful"],
+      projects:[
+        {
+          id:"walnut-marble",
+          category:"condo",
+          property:"Condo",
+          address:"Margaret Ville",
+          name:"Walnut & Marble",
+          pos:"50% 50%",
+          images:[
+            "projects/margaret-ville/margaret-ville-1.jpg",
+            "projects/margaret-ville/margaret-ville-2.jpg",
+            "projects/margaret-ville/margaret-ville-3.jpg",
+            "projects/margaret-ville/margaret-ville-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"shan",
+      name:"Shan",
+      role:"Senior Designer",
+      photo:"team/shan.jpg",
+      bio:"Give him an awkward corner and he will find a way to make it work. With an architectural background, Shan loves turning challenging layouts into clever, functional homes.",
+      tags:["Space-efficient","Function-led"],
+      projects:[
+        {
+          id:"soft-arch",
+          category:"hdb",
+          property:"BTO",
+          address:"113A Pasir Ris Grove",
+          name:"Soft Arch",
+          pos:"50% 50%",
+          images:[
+            "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-1.jpg",
+            "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-2.jpg",
+            "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-3.jpg",
+            "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"lucas",
+      name:"Lucas",
+      role:"Designer",
+      photo:"team/lucas.jpg",
+      bio:"Turns homeowner ideas into real, livable spaces with a straightforward, honest and practical approach—“what you see is what you get.”",
+      tags:["Simple","Honest","Practical"],
+      projects:[
+        {
+          id:"timber-arch",
+          category:"hdb",
+          property:"BTO",
+          address:"224A Mount Vernon",
+          name:"Timber Arch",
+          pos:"50% 50%",
+          images:[
+            "projects/224a-mount-vernon/224a-mount-vernon-1.jpg",
+            "projects/224a-mount-vernon/224a-mount-vernon-2.jpg",
+            "projects/224a-mount-vernon/224a-mount-vernon-3.jpg",
+            "projects/224a-mount-vernon/224a-mount-vernon-4.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      id:"vincy",
+      name:"Vincy",
+      role:"Designer",
+      photo:"team/vincy.jpg",
+      bio:"Backed by 10 years of experience in lighting and bathrooms, Vincy brings deep product and illumination expertise into creating warm, well-resolved spaces.",
+      tags:["Lighting-led","Detail-conscious","Practical"],
+      projects:[
+        {
+          id:"curved-cove",
+          category:"hdb",
+          property:"HDB",
+          address:"Blk 824",
+          name:"Curved Cove",
+          pos:"50% 50%",
+          images:[
+            "projects/824-hdb/824-hdb-1.jpg",
+            "projects/824-hdb/824-hdb-2.jpg",
+            "projects/824-hdb/824-hdb-3.jpg",
+            "projects/824-hdb/824-hdb-4.jpg"
+          ]
+        }
+      ]
+    }
+  ];
+
+  const host=document.getElementById('designer-root');
+  if(!host)return;
+  const id=(host.dataset.designer||new URLSearchParams(location.search).get('id')||'queenie').toLowerCase();
+  const designer=DESIGNERS.find(d=>d.id===id)||DESIGNERS[0];
+  document.title=`${designer.name} — Portfolio · Woodates`;
+
+  window.WOODATES_PROJECTS=designer.projects.map(p=>({
+    id:p.id,
+    property:p.property,
+    address:p.address,
+    name:p.name,
+    images:p.images
+  }));
+
+  const categories=[...new Set(designer.projects.map(p=>p.category))];
+  const showFilters=categories.length>1;
+  const countLabel=n=>String(n).padStart(2,'0')+(n===1?' home':' homes');
+
+  const filterHtml=showFilters
+    ? `<div class="id-filters" role="group" aria-label="Filter projects by property type">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All <span>${String(designer.projects.length).padStart(2,'0')}</span></button>
+        ${categories.map(cat=>{
+          const cnt=designer.projects.filter(p=>p.category===cat).length;
+          const label=cat==='hdb'?'HDB':cat.charAt(0).toUpperCase()+cat.slice(1);
+          return `<button class="filter-btn" type="button" data-filter="${cat}" aria-pressed="false">${label} <span>${String(cnt).padStart(2,'0')}</span></button>`;
+        }).join('')}
+      </div>`
+    : `<span class="eyebrow" style="color:#a5a8a0">Selected works by ${designer.name}</span>`;
+
+  const projectsHtml=designer.projects.map((p,i)=>`
+    <article class="project" data-category="${p.category}">
+      <img src="${p.images[0]}" alt="${p.name} at ${p.address}" style="object-position:${p.pos||'50% 50%'}"${i>0?' loading="lazy"':''}>
+      <button class="project-trigger" type="button" data-project="${p.id}" aria-label="View ${p.name} at ${p.address}"></button>
+      <div class="project-copy">
+        <span class="eyebrow">${p.property} · ${p.address}</span>
+        <h2>${p.name}</h2>
+        <span class="project-view">View home · ${String(p.images.length).padStart(2,'0')} photos ↗</span>
+      </div>
+    </article>`).join('');
+
+  const others=DESIGNERS.filter(d=>d.id!==designer.id);
+  const othersHtml=others.map(o=>`
+    <a class="id-other-card" href="${o.id}.html">
+      <div class="id-other-photo"><img src="${o.photo}" alt="${o.name} — ${o.role} at Woodates" loading="lazy"></div>
+      <div class="id-other-name"><span>${o.name}</span><span>↗</span></div>
+      <span class="id-other-role">${o.role}</span>
+    </a>`).join('');
+
+  host.innerHTML=`
+    <section class="id-hero">
+      <a class="id-breadcrumb" href="portfolio-immersive.html">← All Projects</a>
+      <div class="id-profile">
+        <div class="id-portrait"><img src="${designer.photo}" alt="${designer.name} — ${designer.role} at Woodates"></div>
+        <div class="id-info">
+          <span class="id-role">${designer.role} · Woodates</span>
+          <h1 class="id-name">${designer.name}.</h1>
+          <p class="id-bio">${designer.bio}</p>
+          <div class="id-tags">${designer.tags.map(t=>`<span>${t}</span>`).join('')}</div>
+        </div>
+      </div>
+      <div class="id-bar">
+        ${filterHtml}
+        <span class="id-count" id="project-count" aria-live="polite">${countLabel(designer.projects.length)}</span>
+      </div>
+    </section>
+    <section id="projects">${projectsHtml}</section>
+    <section class="id-others">
+      <div class="id-others-head">
+        <div><span class="eyebrow">Woodates Design Team</span><h2>Other designers.</h2></div>
+        <a class="id-others-all" href="portfolio-immersive.html">Explore all Woodates projects ↗</a>
+      </div>
+      <div class="id-others-grid">${othersHtml}</div>
+    </section>
+    <section class="closing" id="contact">
+      <span class="eyebrow">Your home can feel like yours</span>
+      <h2>Start with a<br>conversation.</h2>
+      <a href="https://wa.me/6589788101" target="_blank" rel="noopener"><span>Schedule a planning call</span><span>↗</span></a>
+    </section>`;
+
+  if(showFilters){
+    const btns=[...host.querySelectorAll('.filter-btn')];
+    const cards=[...host.querySelectorAll('#projects .project')];
+    const countEl=document.getElementById('project-count');
+    btns.forEach(btn=>btn.addEventListener('click',()=>{
+      const f=btn.dataset.filter;
+      let vis=0;
+      cards.forEach(c=>{const m=f==='all'||c.dataset.category===f;c.classList.toggle('is-hidden',!m);if(m)vis++});
+      btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===f)));
+      countEl.textContent=countLabel(vis);
+    }));
+  }
+})();
