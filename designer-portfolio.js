@@ -416,8 +416,7 @@
           images:[
             "projects/308b-tengah/308b-tengah-1.jpg?v=2",
             "projects/308b-tengah/308b-tengah-2.jpg?v=2",
-            "projects/308b-tengah/308b-tengah-3.jpg?v=2",
-            "projects/308b-tengah/308b-tengah-4.jpg?v=2"
+            "projects/308b-tengah/308b-tengah-3.jpg?v=2"
           ]
         },
         {
