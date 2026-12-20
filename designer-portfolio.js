@@ -21,6 +21,76 @@
             "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-3.jpg?v=2",
             "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-4.jpg"
           ]
+        },
+        {
+          id:"quiet-limestone",
+          category:"condo",
+          property:"Condo",
+          address:"Grand Dunman",
+          name:"Quiet Limestone",
+          pos:"50% 50%",
+          images:[
+            "projects/grand-dunman/grand-dunman-1.jpg",
+            "projects/grand-dunman/grand-dunman-2.jpg",
+            "projects/grand-dunman/grand-dunman-3.jpg",
+            "projects/grand-dunman/grand-dunman-4.jpg"
+          ]
+        },
+        {
+          id:"sculpted-wave",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"52 Strathmore Avenue",
+          name:"Sculpted Wave",
+          pos:"50% 52%",
+          images:[
+            "projects/52-strathmore/52-strathmore-1.jpg",
+            "projects/52-strathmore/52-strathmore-2.jpg",
+            "projects/52-strathmore/52-strathmore-3.jpg",
+            "projects/52-strathmore/52-strathmore-4.jpg"
+          ]
+        },
+        {
+          id:"warm-sanctuary",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"402B Toa Payoh",
+          name:"Warm Sanctuary",
+          pos:"50% 50%",
+          images:[
+            "projects/402b-toa-payoh/402b-toa-payoh-1.jpg",
+            "projects/402b-toa-payoh/402b-toa-payoh-2.jpg",
+            "projects/402b-toa-payoh/402b-toa-payoh-3.jpg",
+            "projects/402b-toa-payoh/402b-toa-payoh-4.jpg"
+          ]
+        },
+        {
+          id:"walnut-vein",
+          category:"landed",
+          property:"Landed",
+          address:"Jalan Indah",
+          name:"Walnut & Vein",
+          pos:"50% 50%",
+          images:[
+            "projects/jalan-indah/jalan-indah-1.jpg",
+            "projects/jalan-indah/jalan-indah-2.jpg",
+            "projects/jalan-indah/jalan-indah-3.jpg",
+            "projects/jalan-indah/jalan-indah-4.jpg"
+          ]
+        },
+        {
+          id:"open-arc",
+          category:"hdb",
+          property:"3-room BTO",
+          address:"483C Yishun Grove",
+          name:"Open Arc",
+          pos:"50% 50%",
+          images:[
+            "projects/483c-yishun-grove/483c-yishun-grove-1.jpg",
+            "projects/483c-yishun-grove/483c-yishun-grove-2.jpg",
+            "projects/483c-yishun-grove/483c-yishun-grove-3.jpg",
+            "projects/483c-yishun-grove/483c-yishun-grove-4.jpg"
+          ]
         }
       ]
     },
