@@ -16,10 +16,10 @@
           name:"Walnut & Herringbone",
           pos:"50% 50%",
           images:[
-            "projects/99a-circuit-road/99a-circuit-road-1.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-2.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-3.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-4.jpg"
+            "projects/99a-circuit-road/99a-circuit-road-1.jpg?v=2",
+            "projects/99a-circuit-road/99a-circuit-road-2.jpg?v=2",
+            "projects/99a-circuit-road/99a-circuit-road-3.jpg?v=2",
+            "projects/99a-circuit-road/99a-circuit-road-4.jpg?v=2"
           ]
         },
         {
@@ -30,10 +30,10 @@
           name:"Travertine Arch",
           pos:"50% 50%",
           images:[
-            "projects/532a-bishan/532a-bishan-1.jpg",
-            "projects/532a-bishan/532a-bishan-2.jpg",
-            "projects/532a-bishan/532a-bishan-3.jpg",
-            "projects/532a-bishan/532a-bishan-4.jpg"
+            "projects/532a-bishan/532a-bishan-1.jpg?v=2",
+            "projects/532a-bishan/532a-bishan-2.jpg?v=2",
+            "projects/532a-bishan/532a-bishan-3.jpg?v=2",
+            "projects/532a-bishan/532a-bishan-4.jpg?v=2"
           ]
         },
         {
