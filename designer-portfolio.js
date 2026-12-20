@@ -351,6 +351,48 @@
       tags:["Practical","Quality-driven","Hands-on"],
       projects:[
         {
+          id:"warm-taupe",
+          category:"condo",
+          property:"Condo",
+          address:"Austville Residences",
+          name:"Warm Taupe",
+          pos:"50% 50%",
+          images:[
+            "projects/austville-residences/austville-residences-1.jpg",
+            "projects/austville-residences/austville-residences-2.jpg",
+            "projects/austville-residences/austville-residences-3.jpg",
+            "projects/austville-residences/austville-residences-4.jpg"
+          ]
+        },
+        {
+          id:"bright-oak",
+          category:"condo",
+          property:"Condo",
+          address:"The Lakefront Residences",
+          name:"Bright Oak",
+          pos:"50% 50%",
+          images:[
+            "projects/lakefront-residences/lakefront-residences-1.jpg",
+            "projects/lakefront-residences/lakefront-residences-2.jpg",
+            "projects/lakefront-residences/lakefront-residences-3.jpg",
+            "projects/lakefront-residences/lakefront-residences-4.jpg"
+          ]
+        },
+        {
+          id:"curved-cream",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"630 Jurong West",
+          name:"Curved Cream",
+          pos:"50% 50%",
+          images:[
+            "projects/630-jurong-west/630-jurong-west-1.jpg",
+            "projects/630-jurong-west/630-jurong-west-2.jpg",
+            "projects/630-jurong-west/630-jurong-west-3.jpg",
+            "projects/630-jurong-west/630-jurong-west-4.jpg"
+          ]
+        },
+        {
           id:"monolith-slate",
           category:"hdb",
           property:"HDB Resale",
@@ -362,6 +404,34 @@
             "projects/126a-bto/126a-bto-2.jpg",
             "projects/126a-bto/126a-bto-3.jpg",
             "projects/126a-bto/126a-bto-4.jpg"
+          ]
+        },
+        {
+          id:"terracotta-breeze",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"308B Tengah Park Avenue",
+          name:"Terracotta Breeze",
+          pos:"50% 50%",
+          images:[
+            "projects/308b-tengah/308b-tengah-1.jpg",
+            "projects/308b-tengah/308b-tengah-2.jpg",
+            "projects/308b-tengah/308b-tengah-3.jpg",
+            "projects/308b-tengah/308b-tengah-4.jpg"
+          ]
+        },
+        {
+          id:"walnut-suite",
+          category:"condo",
+          property:"Condo",
+          address:"The Esparis",
+          name:"Walnut Suite",
+          pos:"50% 50%",
+          images:[
+            "projects/the-esparis/the-esparis-1.jpg",
+            "projects/the-esparis/the-esparis-2.jpg",
+            "projects/the-esparis/the-esparis-3.jpg",
+            "projects/the-esparis/the-esparis-4.jpg"
           ]
         }
       ]
