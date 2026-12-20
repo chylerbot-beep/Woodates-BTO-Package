@@ -9,6 +9,34 @@
       tags:["Detail-conscious","Beautiful & practical"],
       projects:[
         {
+          id:"walnut-herringbone",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"99A Circuit Road",
+          name:"Walnut & Herringbone",
+          pos:"50% 50%",
+          images:[
+            "projects/99a-circuit-road/99a-circuit-road-1.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-2.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-3.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-4.jpg"
+          ]
+        },
+        {
+          id:"travertine-arch",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532A Bishan",
+          name:"Travertine Arch",
+          pos:"50% 50%",
+          images:[
+            "projects/532a-bishan/532a-bishan-1.jpg",
+            "projects/532a-bishan/532a-bishan-2.jpg",
+            "projects/532a-bishan/532a-bishan-3.jpg",
+            "projects/532a-bishan/532a-bishan-4.jpg"
+          ]
+        },
+        {
           id:"gathering-nook",
           category:"hdb",
           property:"5-room BTO",
@@ -163,20 +191,6 @@
           ]
         },
         {
-          id:"walnut-herringbone",
-          category:"hdb",
-          property:"4-room BTO",
-          address:"99A Circuit Road",
-          name:"Walnut & Herringbone",
-          pos:"50% 50%",
-          images:[
-            "projects/99a-circuit-road/99a-circuit-road-1.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-2.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-3.jpg",
-            "projects/99a-circuit-road/99a-circuit-road-4.jpg"
-          ]
-        },
-        {
           id:"navy-marble",
           category:"hdb",
           property:"5-room BTO",
@@ -202,20 +216,6 @@
             "projects/10-jalan-kukoh/10-jalan-kukoh-2.jpg",
             "projects/10-jalan-kukoh/10-jalan-kukoh-3.jpg",
             "projects/10-jalan-kukoh/10-jalan-kukoh-4.jpg"
-          ]
-        },
-        {
-          id:"travertine-arch",
-          category:"hdb",
-          property:"4-room BTO",
-          address:"532A Bishan",
-          name:"Travertine Arch",
-          pos:"50% 50%",
-          images:[
-            "projects/532a-bishan/532a-bishan-1.jpg",
-            "projects/532a-bishan/532a-bishan-2.jpg",
-            "projects/532a-bishan/532a-bishan-3.jpg",
-            "projects/532a-bishan/532a-bishan-4.jpg"
           ]
         },
         {
