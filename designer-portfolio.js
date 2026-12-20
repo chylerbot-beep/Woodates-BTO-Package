@@ -91,6 +91,118 @@
             "projects/483c-yishun-grove/483c-yishun-grove-3.jpg",
             "projects/483c-yishun-grove/483c-yishun-grove-4.jpg"
           ]
+        },
+        {
+          id:"shaker-vein",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"97B Circuit Road",
+          name:"Shaker & Vein",
+          pos:"50% 50%",
+          images:[
+            "projects/97b-circuit-road/97b-circuit-road-1.jpg",
+            "projects/97b-circuit-road/97b-circuit-road-2.jpg",
+            "projects/97b-circuit-road/97b-circuit-road-3.jpg",
+            "projects/97b-circuit-road/97b-circuit-road-4.jpg"
+          ]
+        },
+        {
+          id:"copen-ivory",
+          category:"condo",
+          property:"Condo",
+          address:"Copen Grand",
+          name:"Copen Ivory",
+          pos:"50% 50%",
+          images:[
+            "projects/copen-grand/copen-grand-1.jpg",
+            "projects/copen-grand/copen-grand-2.jpg",
+            "projects/copen-grand/copen-grand-3.jpg",
+            "projects/copen-grand/copen-grand-4.jpg"
+          ]
+        },
+        {
+          id:"ribbon-cove",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"967A Tampines Street 96",
+          name:"Ribbon Cove",
+          pos:"50% 48%",
+          images:[
+            "projects/967a-tampines/967a-tampines-1.jpg",
+            "projects/967a-tampines/967a-tampines-2.jpg",
+            "projects/967a-tampines/967a-tampines-3.jpg",
+            "projects/967a-tampines/967a-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"espresso-noir",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"325A Tengah Garden Walk",
+          name:"Espresso Noir",
+          pos:"50% 50%",
+          images:[
+            "projects/325a-tengah/325a-tengah-1.jpg",
+            "projects/325a-tengah/325a-tengah-2.jpg",
+            "projects/325a-tengah/325a-tengah-3.jpg",
+            "projects/325a-tengah/325a-tengah-4.jpg"
+          ]
+        },
+        {
+          id:"arch-credenza",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"665C Tampines Street 64",
+          name:"Arch Credenza",
+          pos:"50% 50%",
+          images:[
+            "projects/665c-tampines/665c-tampines-1.jpg",
+            "projects/665c-tampines/665c-tampines-2.jpg",
+            "projects/665c-tampines/665c-tampines-3.jpg",
+            "projects/665c-tampines/665c-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"walnut-herringbone",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"99A Circuit Road",
+          name:"Walnut & Herringbone",
+          pos:"50% 50%",
+          images:[
+            "projects/99a-circuit-road/99a-circuit-road-1.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-2.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-3.jpg",
+            "projects/99a-circuit-road/99a-circuit-road-4.jpg"
+          ]
+        },
+        {
+          id:"navy-marble",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"965D Tampines Street 96",
+          name:"Navy & Marble",
+          pos:"50% 50%",
+          images:[
+            "projects/965d-tampines/965d-tampines-1.jpg",
+            "projects/965d-tampines/965d-tampines-2.jpg",
+            "projects/965d-tampines/965d-tampines-3.jpg",
+            "projects/965d-tampines/965d-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"amber-teal",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"10 Jalan Kukoh",
+          name:"Amber & Teal",
+          pos:"50% 52%",
+          images:[
+            "projects/10-jalan-kukoh/10-jalan-kukoh-1.jpg",
+            "projects/10-jalan-kukoh/10-jalan-kukoh-2.jpg",
+            "projects/10-jalan-kukoh/10-jalan-kukoh-3.jpg",
+            "projects/10-jalan-kukoh/10-jalan-kukoh-4.jpg"
+          ]
         }
       ]
     },
