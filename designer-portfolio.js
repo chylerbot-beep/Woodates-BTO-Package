@@ -203,6 +203,118 @@
             "projects/10-jalan-kukoh/10-jalan-kukoh-3.jpg",
             "projects/10-jalan-kukoh/10-jalan-kukoh-4.jpg"
           ]
+        },
+        {
+          id:"travertine-arch",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532A Bishan",
+          name:"Travertine Arch",
+          pos:"50% 50%",
+          images:[
+            "projects/532a-bishan/532a-bishan-1.jpg",
+            "projects/532a-bishan/532a-bishan-2.jpg",
+            "projects/532a-bishan/532a-bishan-3.jpg",
+            "projects/532a-bishan/532a-bishan-4.jpg"
+          ]
+        },
+        {
+          id:"cloud-walnut",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"117C Rivervale Drive",
+          name:"Cloud & Walnut",
+          pos:"50% 55%",
+          images:[
+            "projects/117c-rivervale/117c-rivervale-1.jpg",
+            "projects/117c-rivervale/117c-rivervale-2.jpg",
+            "projects/117c-rivervale/117c-rivervale-3.jpg",
+            "projects/117c-rivervale/117c-rivervale-4.jpg"
+          ]
+        },
+        {
+          id:"copen-cove",
+          category:"condo",
+          property:"Condo",
+          address:"Copen Grand · Tengah",
+          name:"Copen Cove",
+          pos:"50% 50%",
+          images:[
+            "projects/51-tengah-copen/51-tengah-copen-1.jpg",
+            "projects/51-tengah-copen/51-tengah-copen-2.jpg",
+            "projects/51-tengah-copen/51-tengah-copen-3.jpg",
+            "projects/51-tengah-copen/51-tengah-copen-4.jpg"
+          ]
+        },
+        {
+          id:"halo-mirror",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"961B Tampines",
+          name:"Halo Mirror",
+          pos:"50% 50%",
+          images:[
+            "projects/961b-tampines/961b-tampines-1.jpg",
+            "projects/961b-tampines/961b-tampines-2.jpg",
+            "projects/961b-tampines/961b-tampines-3.jpg",
+            "projects/961b-tampines/961b-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"luminous-bay",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"216A Tengah Garden Avenue",
+          name:"Luminous Bay",
+          pos:"50% 50%",
+          images:[
+            "projects/216a-tengah/216a-tengah-1.jpg",
+            "projects/216a-tengah/216a-tengah-2.jpg",
+            "projects/216a-tengah/216a-tengah-3.jpg",
+            "projects/216a-tengah/216a-tengah-4.jpg"
+          ]
+        },
+        {
+          id:"curved-linen",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"118A Plantation Crescent",
+          name:"Curved Linen",
+          pos:"50% 55%",
+          images:[
+            "projects/118a-plantation/118a-plantation-1.jpg",
+            "projects/118a-plantation/118a-plantation-2.jpg",
+            "projects/118a-plantation/118a-plantation-3.jpg",
+            "projects/118a-plantation/118a-plantation-4.jpg"
+          ]
+        },
+        {
+          id:"pebble-curve",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"970A Tampines Street 96",
+          name:"Pebble Curve",
+          pos:"50% 52%",
+          images:[
+            "projects/970a-tampines/970a-tampines-1.jpg",
+            "projects/970a-tampines/970a-tampines-2.jpg",
+            "projects/970a-tampines/970a-tampines-3.jpg",
+            "projects/970a-tampines/970a-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"fluted-island",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"679A Punggol Drive",
+          name:"Fluted Island",
+          pos:"50% 55%",
+          images:[
+            "projects/679a-punggol/679a-punggol-1.jpg",
+            "projects/679a-punggol/679a-punggol-2.jpg",
+            "projects/679a-punggol/679a-punggol-3.jpg",
+            "projects/679a-punggol/679a-punggol-4.jpg"
+          ]
         }
       ]
     },
