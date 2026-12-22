@@ -44,10 +44,10 @@
           name:"Piano & Hearth",
           pos:"50% 55%",
           images:[
-            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-1.jpg",
-            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-2.jpg?v=t1222",
-            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-3.jpg?v=t1222",
-            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-4.jpg"
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-1.jpg?v=c1222",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-2.jpg?v=c1222",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-3.jpg?v=c1222",
+            "5-room-BTO-package-images/588A-Costa-Grove-warm-minimalist/588A-Costa-Grove-warm-minimalist-4.jpg?v=c1222"
           ]
         },
         {
@@ -327,20 +327,6 @@
       tags:["Explorative","Considered","Function-led"],
       projects:[
         {
-          id:"cement-glow",
-          category:"hdb",
-          property:"4-room BTO",
-          address:"97A Circuit Road",
-          name:"Cement & Glow",
-          pos:"50% 50%",
-          images:[
-            "projects/97a-circuit-road/97a-circuit-road-1.jpg?v=2",
-            "projects/97a-circuit-road/97a-circuit-road-2.jpg?v=t1222",
-            "projects/97a-circuit-road/97a-circuit-road-3.jpg?v=2",
-            "projects/97a-circuit-road/97a-circuit-road-4.jpg"
-          ]
-        },
-        {
           id:"cream-charcoal",
           category:"hdb",
           property:"4-room BTO",
@@ -350,36 +336,7 @@
           images:[
             "projects/400a-tampines/400a-tampines-1.jpg",
             "projects/400a-tampines/400a-tampines-2.jpg",
-            "projects/400a-tampines/400a-tampines-3.jpg",
             "projects/400a-tampines/400a-tampines-4.jpg"
-          ]
-        },
-        {
-          id:"hidden-vanity",
-          category:"hdb",
-          property:"4-room BTO",
-          address:"532A Bishan Street 14",
-          name:"Hidden Vanity",
-          pos:"50% 50%",
-          images:[
-            "projects/532a-bishan-vanity/532a-bishan-vanity-1.jpg",
-            "projects/532a-bishan-vanity/532a-bishan-vanity-2.jpg",
-            "projects/532a-bishan-vanity/532a-bishan-vanity-3.jpg",
-            "projects/532a-bishan-vanity/532a-bishan-vanity-4.jpg"
-          ]
-        },
-        {
-          id:"sage-oak",
-          category:"hdb",
-          property:"4-room BTO",
-          address:"532B Bishan Street 14",
-          name:"Sage & Oak",
-          pos:"50% 50%",
-          images:[
-            "projects/532b-bishan/532b-bishan-1.jpg?v=2",
-            "projects/532b-bishan/532b-bishan-2.jpg?v=t1222",
-            "projects/532b-bishan/532b-bishan-3.jpg?v=t1222",
-            "projects/532b-bishan/532b-bishan-4.jpg?v=t1222"
           ]
         },
         {
@@ -422,6 +379,48 @@
             "projects/535b-bishan/535b-bishan-2.jpg",
             "projects/535b-bishan/535b-bishan-3.jpg",
             "projects/535b-bishan/535b-bishan-4.jpg"
+          ]
+        },
+        {
+          id:"cement-glow",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"97A Circuit Road",
+          name:"Cement & Glow",
+          pos:"50% 50%",
+          images:[
+            "projects/97a-circuit-road/97a-circuit-road-1.jpg?v=2",
+            "projects/97a-circuit-road/97a-circuit-road-2.jpg?v=t1222",
+            "projects/97a-circuit-road/97a-circuit-road-3.jpg?v=2",
+            "projects/97a-circuit-road/97a-circuit-road-4.jpg"
+          ]
+        },
+        {
+          id:"hidden-vanity",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532A Bishan Street 14",
+          name:"Hidden Vanity",
+          pos:"50% 50%",
+          images:[
+            "projects/532a-bishan-vanity/532a-bishan-vanity-1.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-2.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-3.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-4.jpg"
+          ]
+        },
+        {
+          id:"sage-oak",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532B Bishan Street 14",
+          name:"Sage & Oak",
+          pos:"50% 50%",
+          images:[
+            "projects/532b-bishan/532b-bishan-1.jpg?v=2",
+            "projects/532b-bishan/532b-bishan-2.jpg?v=t1222",
+            "projects/532b-bishan/532b-bishan-3.jpg?v=t1222",
+            "projects/532b-bishan/532b-bishan-4.jpg?v=t1222"
           ]
         }
       ]
