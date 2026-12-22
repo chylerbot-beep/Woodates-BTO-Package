@@ -382,6 +382,19 @@
           ]
         },
         {
+          id:"oak-calm",
+          category:"hdb",
+          property:"2-room Flexi",
+          address:"95A Circuit Road",
+          name:"Oak & Calm",
+          pos:"50% 50%",
+          images:[
+            "projects/95a-circuit-road/95a-circuit-road-1.jpg",
+            "projects/95a-circuit-road/95a-circuit-road-2.jpg",
+            "projects/95a-circuit-road/95a-circuit-road-3.jpg"
+          ]
+        },
+        {
           id:"cement-glow",
           category:"hdb",
           property:"4-room BTO",
