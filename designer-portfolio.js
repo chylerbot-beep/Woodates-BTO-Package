@@ -339,6 +339,76 @@
             "projects/97a-circuit-road/97a-circuit-road-3.jpg?v=2",
             "projects/97a-circuit-road/97a-circuit-road-4.jpg"
           ]
+        },
+        {
+          id:"cream-charcoal",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"400A Tampines Street 41",
+          name:"Cream & Charcoal",
+          pos:"50% 50%",
+          images:[
+            "projects/400a-tampines/400a-tampines-1.jpg",
+            "projects/400a-tampines/400a-tampines-2.jpg",
+            "projects/400a-tampines/400a-tampines-3.jpg",
+            "projects/400a-tampines/400a-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"hidden-vanity",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532A Bishan Street 14",
+          name:"Hidden Vanity",
+          pos:"50% 50%",
+          images:[
+            "projects/532a-bishan-vanity/532a-bishan-vanity-1.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-2.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-3.jpg",
+            "projects/532a-bishan-vanity/532a-bishan-vanity-4.jpg"
+          ]
+        },
+        {
+          id:"sage-oak",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"532B Bishan Street 14",
+          name:"Sage & Oak",
+          pos:"50% 50%",
+          images:[
+            "projects/532b-bishan/532b-bishan-1.jpg",
+            "projects/532b-bishan/532b-bishan-2.jpg",
+            "projects/532b-bishan/532b-bishan-3.jpg",
+            "projects/532b-bishan/532b-bishan-4.jpg"
+          ]
+        },
+        {
+          id:"sand-cocoa",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"535A Bishan Street 13",
+          name:"Sand & Cocoa",
+          pos:"50% 50%",
+          images:[
+            "projects/535a-bishan/535a-bishan-1.jpg",
+            "projects/535a-bishan/535a-bishan-2.jpg",
+            "projects/535a-bishan/535a-bishan-3.jpg",
+            "projects/535a-bishan/535a-bishan-4.jpg"
+          ]
+        },
+        {
+          id:"emerald-walnut",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"289C Toh Guan Road",
+          name:"Emerald & Walnut",
+          pos:"50% 50%",
+          images:[
+            "projects/289c-toh-guan/289c-toh-guan-1.jpg",
+            "projects/289c-toh-guan/289c-toh-guan-2.jpg",
+            "projects/289c-toh-guan/289c-toh-guan-3.jpg",
+            "projects/289c-toh-guan/289c-toh-guan-4.jpg"
+          ]
         }
       ]
     },
@@ -455,6 +525,48 @@
             "projects/tai-keng-garden/tai-keng-garden-2.jpg",
             "projects/tai-keng-garden/tai-keng-garden-3.jpg",
             "projects/tai-keng-garden/tai-keng-garden-4.jpg"
+          ]
+        },
+        {
+          id:"dressing-room",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"724 Clementi West Street 2",
+          name:"The Dressing Room",
+          pos:"50% 50%",
+          images:[
+            "projects/724-clementi/724-clementi-1.jpg",
+            "projects/724-clementi/724-clementi-2.jpg",
+            "projects/724-clementi/724-clementi-3.jpg",
+            "projects/724-clementi/724-clementi-4.jpg"
+          ]
+        },
+        {
+          id:"midnight-island",
+          category:"hdb",
+          property:"5-room BTO",
+          address:"965A Tampines Street 96",
+          name:"Midnight Island",
+          pos:"50% 50%",
+          images:[
+            "projects/965a-tampines/965a-tampines-1.jpg",
+            "projects/965a-tampines/965a-tampines-2.jpg",
+            "projects/965a-tampines/965a-tampines-3.jpg",
+            "projects/965a-tampines/965a-tampines-4.jpg"
+          ]
+        },
+        {
+          id:"quiet-arch",
+          category:"hdb",
+          property:"3-room BTO",
+          address:"306B Tengah Drive",
+          name:"Dark Timber",
+          pos:"50% 50%",
+          images:[
+            "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-01.png",
+            "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-02.png",
+            "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-03.png",
+            "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-04.png"
           ]
         }
       ]
