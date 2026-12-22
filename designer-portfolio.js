@@ -376,10 +376,10 @@
           name:"Sage & Oak",
           pos:"50% 50%",
           images:[
-            "projects/532b-bishan/532b-bishan-1.jpg",
-            "projects/532b-bishan/532b-bishan-2.jpg",
-            "projects/532b-bishan/532b-bishan-3.jpg",
-            "projects/532b-bishan/532b-bishan-4.jpg"
+            "projects/532b-bishan/532b-bishan-1.jpg?v=2",
+            "projects/532b-bishan/532b-bishan-2.jpg?v=2",
+            "projects/532b-bishan/532b-bishan-3.jpg?v=2",
+            "projects/532b-bishan/532b-bishan-4.jpg?v=2"
           ]
         },
         {
@@ -568,6 +568,20 @@
             "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-03.png",
             "3-room/306B-Tengah-Drive-Modern-Contemporary/306B-Tengah-Drive-Modern-Contemporary-04.png"
           ]
+        },
+        {
+          id:"amber-glass",
+          category:"hdb",
+          property:"HDB Resale",
+          address:"305D Anchorvale Link",
+          name:"Amber Glass",
+          pos:"50% 50%",
+          images:[
+            "projects/305d-anchorvale/305d-anchorvale-1.jpg",
+            "projects/305d-anchorvale/305d-anchorvale-2.jpg",
+            "projects/305d-anchorvale/305d-anchorvale-3.jpg",
+            "projects/305d-anchorvale/305d-anchorvale-4.jpg"
+          ]
         }
       ]
     },
@@ -616,6 +630,20 @@
             "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-3.jpg",
             "projects/113a-pasir-ris-grove/113a-pasir-ris-grove-4.jpg"
           ]
+        },
+        {
+          id:"quiet-olive",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"134A Tengah Garden Avenue",
+          name:"Quiet Olive",
+          pos:"50% 50%",
+          images:[
+            "projects/134a-tengah/134a-tengah-1.jpg",
+            "projects/134a-tengah/134a-tengah-2.jpg",
+            "projects/134a-tengah/134a-tengah-3.jpg",
+            "projects/134a-tengah/134a-tengah-4.jpg"
+          ]
         }
       ]
     },
@@ -639,6 +667,20 @@
             "projects/224a-mount-vernon/224a-mount-vernon-2.jpg",
             "projects/224a-mount-vernon/224a-mount-vernon-3.jpg?v=2",
             "projects/224a-mount-vernon/224a-mount-vernon-4.jpg?v=2"
+          ]
+        },
+        {
+          id:"walnut-chalk",
+          category:"hdb",
+          property:"3-room BTO",
+          address:"75B Circuit Road",
+          name:"Walnut & Chalk",
+          pos:"50% 50%",
+          images:[
+            "projects/75b-circuit/75b-circuit-1.jpg",
+            "projects/75b-circuit/75b-circuit-2.jpg",
+            "projects/75b-circuit/75b-circuit-3.jpg",
+            "projects/75b-circuit/75b-circuit-4.jpg"
           ]
         }
       ]
