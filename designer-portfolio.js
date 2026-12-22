@@ -107,20 +107,6 @@
           ]
         },
         {
-          id:"open-arc",
-          category:"hdb",
-          property:"3-room BTO",
-          address:"483C Yishun Grove",
-          name:"Open Arc",
-          pos:"50% 50%",
-          images:[
-            "projects/483c-yishun-grove/483c-yishun-grove-1.jpg?v=t1222",
-            "projects/483c-yishun-grove/483c-yishun-grove-2.jpg?v=t1222",
-            "projects/483c-yishun-grove/483c-yishun-grove-3.jpg?v=t1222",
-            "projects/483c-yishun-grove/483c-yishun-grove-4.jpg?v=t1222"
-          ]
-        },
-        {
           id:"shaker-vein",
           category:"hdb",
           property:"4-room BTO",
@@ -314,6 +300,20 @@
             "projects/679a-punggol/679a-punggol-2.jpg?v=t1222",
             "projects/679a-punggol/679a-punggol-3.jpg?v=t1222",
             "projects/679a-punggol/679a-punggol-4.jpg?v=t1222"
+          ]
+        },
+        {
+          id:"open-arc",
+          category:"hdb",
+          property:"3-room BTO",
+          address:"483C Yishun Grove",
+          name:"Open Arc",
+          pos:"34% 50%",
+          images:[
+            "3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-2.png",
+            "3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-3.png",
+            "3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-4.png",
+            "3-room/483C-Yishun-Grove-Warm-Minimalist/483C-Yishun-Grove-Warm-Minimalist-1.png"
           ]
         }
       ]
