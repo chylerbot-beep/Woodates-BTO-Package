@@ -409,6 +409,20 @@
             "projects/289c-toh-guan/289c-toh-guan-3.jpg",
             "projects/289c-toh-guan/289c-toh-guan-4.jpg"
           ]
+        },
+        {
+          id:"ink-mosaic",
+          category:"hdb",
+          property:"4-room BTO",
+          address:"535B Bishan Street 13",
+          name:"Ink & Mosaic",
+          pos:"50% 50%",
+          images:[
+            "projects/535b-bishan/535b-bishan-1.jpg",
+            "projects/535b-bishan/535b-bishan-2.jpg",
+            "projects/535b-bishan/535b-bishan-3.jpg",
+            "projects/535b-bishan/535b-bishan-4.jpg"
+          ]
         }
       ]
     },
